@@ -1,80 +1,64 @@
-## ¿Qué es Instagram?
-Instagram es una aplicación móvil cuyo principio es, en realidad, bastante sencillo: compartir fotos y/o vídeos cortos. Muchos filtros te permiten decorar tus creaciones antes de compartirlas, lo que hace más divertido su uso. También existe la opción de crear composiciones de imágenes, hyperlapses o animaciones tipo Gifs utilizando aplicaciones como Boomerang, Layout e Hyperlapse (propiedad de Instagram).
-En definitiva, Instagram prioriza la creatividad de sus usuarios, lo que hace que tenga éxito . Al igual que en Facebook, puedes suscribirte a otros usuarios, chatear, dar "me gusta" a sus fotos y utilizar hashtags (lee nuestro artículo sobre qué es un hashtag). Intagram es una red que te permite llegar a los usuarios tanto a nivel global como local según sus objetivos y propósitos. Puedes conseguir suscriptores, likes, comentarios a tu página en [https://zonesmm.com/](https://zonesmm.com/)` 
+Youtube es el servicio de alojamiento de vídeos más popular. Por eso, atraer suscriptores a tu canal es uno de los temas más candentes. puedes utilizar[comprar suscriptores youtube](https://zonesmm.com/comprar-suscriptores-youtube/)  para aumentar tu audiencia y conseguir más suscriptores. 
 
-## Por qué usar Instagram
+![](https://d.radikal.ru/d40/2108/30/006ff5f300e2.png)
 
 
-Instagram en cifras
-Instgram es propiedad de Facebook desde 2012. Las dos redes han estado estrechamente vinculadas desde entonces. Las fotos de Instagram se pueden publicar automáticamente en tu cuenta de Facebook y ahora se pueden crear publicaciones patrocinadas (anuncios) a través del sistema de publicidad de Facebook.
-La red social cuenta con más de 500 millones de usuarios activos en todo el mundo, de los cuales unos 10 millones en Francia . La mayoría de sus usuarios son jóvenes de entre 16 y 34 años:
-El 41% de los usuarios de entre 16 y 24 años
-El 35% de sus usuarios tiene entre 25 y 34 años
-Se publican 95 millones de fotos/vídeos al día en todo el mundo
-4.200 millones de likes al día
-Así que el objetivo potencial de las marcas son los jóvenes. Además, este grupo de edad tiene más usuarios de Instagram en comparación con Facebook. Su 68% comparte en Instagram con la marca y sólo el 32% en Facebook . Así que no es de extrañar que encontremos que el 85% de las grandes marcas están presentes y activas en esta red .
-¿Cuáles son las ventajas de Instagram?
-Dependiendo de tus objetivos, el uso de las redes sociales de Instagram te beneficiará:
-Redirija a su público a su sitio web
-Aumentar las conversiones en su sitio web (ventas en línea)
-Aumentar el compromiso con su marca (publicar y compartir)
-Aumente el conocimiento de su marca
-Aumenta el número de visualizaciones de tus vídeos
-Aumente el número de instalaciones de su aplicación
- 
-Use-Instagram
-## ¿Cómo usar Instagram para tu negocio?
+       **Cómo conseguir más suscriptores en YouTube: 13 estrategias básicas.**
 
-He aquí 9 consejos de una agencia especializada en gestión de comunidades:
 
- 1. Publicar fotos regularmente
- No hay fotos... o más bien si en realidad 🙂 Como para cualquier medio social, la regla de oro es ser activo REGULARMENTE, de lo contrario no funcionará. Tienes que publicar al menos 2-3 veces a la semana y al menos 2 veces al día. Por supuesto, esto dependerá de su tiempo y de su contenido a transmitir. Si eres un instagramer habitual, será difícil mantener la comunidad.
- hashtag instagram
+**1 **- publicaciones de calidad y contenido útil
+Puede parecer obvio, pero te sorprendería saber cuántos vídeos son de mala calidad o carecen completamente de sentido. Si te apetece publicar un vídeo oscuro con una mala toma de la parada en un local de comida rápida de noche, hazlo en tu canal personal (y considera la posibilidad de hacerlo privado).
 
-2  Usar hashtags
+Cree un contenido único para su página de marca o fíjese en las tendencias y los temas populares para centrar sus esfuerzos. (Lee sobre ello: 5 maneras de encontrar temas relevantes para tu contenido )
 
- Este es un elemento importante para dar a conocer su cuenta. De hecho, los hashtags que utilices redirigirán a los usuarios a tus imágenes a través de las búsquedas internas en las redes sociales. Por ejemplo, una marca de helados puede utilizar los hashtags #glace #sorbet #cremeglacee #gourmand etc. etc. para atraer seguidores y aumentar su visibilidad. Los hashtags deben estar relacionados con su negocio o ubicación.
- Instagram también te permite conocer los hashtags más populares, ¡aprovéchalos y úsalos!
+Si su producto o servicio está respaldado por expertos, pídales que respondan a las preguntas más frecuentes (a través de un vídeo de preguntas y respuestas) o pídales que muestren cómo su marca resuelve problemas típicos. Haz una lista de las expectativas y reticencias de tu público y luego crea vídeos que satisfagan esas necesidades.
 
- 3 - Comuníquese con su comunidad
+**#2 **- elija cuidadosamente su título y descripción Los títulos y las descripciones de tus vídeos forman parte de la primera impresión que causa tu marca en YouTube. Por lo tanto, deben reflejar la calidad por la que su empresa es conocida (o intenta serlo).
 
-Al igual que en Facebook, está de moda responder y reaccionar a los comentarios. Te acercarás a tu comunidad y construirás una buena imagen . Estos intercambios le ayudarán a mejorar su cuenta y le darán definitivamente nuevas ideas. Para comunicar bien en Instagram, tienes varias opciones:
- Ofrece una gran descripción de tus fotos (texto + hashtags + cita qq + emoticonos)
- comentar las entradas relacionadas con su actividad
- Volver a publicar fotos de sus productos tomadas por los usuarios
- responder a las preguntas
- hacer preguntas para iniciar una conversación
- dar consejos o información útil sobre sus productos
- etiquetar a tus amigos
- dejar comentarios ...
- 4 - seguir las cuentas adecuadas
+El tamaño de los titulares en YouTube está limitado a 100 caracteres. Así que debe ser lo más claro y conciso posible. El título de tu vídeo es el que atraerá a tu audiencia y decidirá si hace clic en tu contenido o no. A nadie le gusta ser engañado y descubrir que está viendo un contenido que no le interesa. Así que asegúrese de que su titular y su descripción sean lo más claros posible.
 
- Apuntarse a las cuentas más influyentes de tu sector es muy recomendable por varias razones: por un lado, puedes esperar que algunas de estas cuentas te sigan a ti; por otro, seguir a cuentas creadas en una comunidad mayor será una ventaja. Encontrar este tipo de cuentas es fácil si se utiliza el motor de búsqueda interno de Instagram.
+consejos que se aplican más específicamente a la descripción de tus vídeos de YouTube y te ayudan a atraer más suscriptores:
 
- 5 - Me gustan las fotos de otras personas
+Rellenar con una descripción : Mucha gente no da una descripción y se priva así de una oportunidad increíble para optimizar sus vídeos. Utilice etiquetas: Las etiquetas actúan como palabras clave para sus vídeos. Al descuidarlas, se está perdiendo una gran cantidad de resultados de búsqueda. Evite copiar y pegar: en su lugar, escriba una descripción única, significativa y rica en palabras clave que YouTube reconozca. Añade URLs: atrae tráfico a tu sitio web y otros canales sociales incluyendo URLs en tu descripción.
+** #3** - Incluir una clara llamada a la acción Las funciones integradas de YouTube facilitan la inclusión de una llamada a la acción en tus vídeos. Si alguien toma la iniciativa de hacer clic en tu vídeo y verlo, ya tienes la mitad del camino recorrido. Suele haber cierto interés por interactuar con contenidos como los vídeos, aunque al principio puede ser limitado. Así que asegúrese de mostrar a su público lo que puede hacer para obtener más información y continuar la relación. Si tu objetivo es hacer crecer tu lista de suscriptores, tu llamada a la acción puede ser como "¡Suscríbete ahora! ". Los profesionales del marketing utilizan YouTube para diversos fines, desde la generación de tráfico hasta la captación de clientes potenciales.
 
- Si calificas las fotos de otras cuentas, ocasionalmente podrás suscribirte a ellas. Utiliza el motor de búsqueda para seleccionar un hashtag relacionado con tu actividad para encontrar fotos con ese hashtag y, a continuación, simplemente dale a me gusta a algunas fotos de la lista. Por otro lado, muestra que eres regularmente activo en línea. Siempre es bueno.
+Hay varios métodos diferentes para incorporar una llamada a la acción en tus vídeos de YouTube. Aquí están los tres principales.
 
- 6 - Citar a las personas
+Llamada a la acción por voz: Si se ajusta al contexto, pida a la persona que habla en el vídeo que diga a los espectadores qué acción deben realizar. Llamada a la acción en texto: utilice titulares o subtítulos para compartir información y sugerencias para que sus clientes actúen. Botones de llamada a la acción. Para aumentar la interactividad de tus vídeos, puedes añadir un botón o una capa a tu contenido con una llamada a la acción.
 
- En la sección de comentarios de tu foto, puedes citar a otras personas utilizando @ seguido del nombre de la cuenta de destino. Al enlazar con una cuenta más conocida, puedes esperar que ésta transmita tu foto y te dé así acceso a su comunidad. Así llegarás a más gente. En 2014 un estudio demostró que mencionar otra cuenta en su descripción general puede suponer un aumento del engagement en un 56% .
- También puedes citar a personas en una foto, pero ten cuidado porque puede no gustar a los interesados.
- 7 - Vincula tu cuenta de Instagram a Facebook
+**#4** - Crear un tráiler atractivo en YouTube. Para atraer a los espectadores a tu canal y conseguir nuevos suscriptores, un tráiler de YouTube permite a tu público potencial conocer el tema de tu contenido. El blog YouTube Creator ofrece los siguientes consejos para crear el mejor tráiler:
 
- Todo lo que dice el título... de esta manera duplicarás el número de publicaciones con fotos (1 foto en Instagram se añadirá a Facebook) y, por tanto, aumentarás las posibilidades de que te vean y te sigan. De esta manera, tus seguidores de Facebook te seguirán en Instagram.
-promoción en instagram
+Incluya una llamada a la acción clara que anime a los espectadores a suscribirse. Presente su canal de forma entretenida y no de forma objetiva. Especifique qué vídeos pueden ver los espectadores en su canal y con qué frecuencia. Piensa en el contexto del vídeo que se verá en tu canal (quizás después de tu otro vídeo). Aunque no haya una longitud ideal, elija un formato corto.
+ **#5** - Trabaja en la apariencia de tu canal. Tu canal de YouTube es una plataforma de marketing en sí misma, tienes que cuidarla igual que haces con tus otros perfiles online. Es un verdadero activo para su negocio, y también debe tener en cuenta el estilo y la voz de su marca. Su canal debe tener un aspecto profesional y atractivo, ya que es la principal representación visual de su empresa. Piensa en lo que quieres que sientan y hagan los espectadores en tu canal y en cómo el aspecto general de tu canal puede ayudarte a conseguir esos objetivos.
 
- 8 - Utilizar la publicidad
- Un pequeño aumento de sueldo que le dará buena visibilidad y número de seguidores en poco tiempo. Las publicaciones de anuncios son una buena manera de impulsar su cuenta desde el principio, dirigiéndose adecuadamente a su público. Los anuncios pueden redirigir a su sitio web o llegar a sus usuarios más cercanos (una buena idea para los negocios). Aún así, utilízalo con moderación para que no te etiqueten como "cuenta publicitaria".
+Concéntrese en el contenido: "Su marca debe coincidir con el tipo de contenido que produce. " Elige bien el icono de tu canal: "El icono marca tu canal en cualquier lugar de Google y YouTube. Así que hay que asegurarse de que sea estéticamente agradable tanto en pequeño como en gran formato. YouTube recomienda utilizar un archivo de 800 x 800 píxeles en formato JPG, GIF, BMP o PNG. Trabaja en el banner superior de tu canal: "El banner superior de tu canal es una gran manera de mostrar la personalidad de tu canal. Aparece en todas las plataformas en las que los espectadores pueden ver su canal (televisión, smartphone, tableta, etc.). Utilice un tamaño de imagen de al menos 2560 x 1440 [píxeles]. "
 
- 9 - ¡¡¡Sea creativo!!!
+**6 **- ajustar las miniaturas de los vídeos
+Puedes mejorar el aspecto de tu canal personalizando las miniaturas de los vídeos. Utilice fuentes, colores e imágenes de marca que reflejen su contenido. Recuerda: ¡una viñeta es mejor que un largo discurso! Como explica Creator Academy, "los iconos de vídeo personalizados permiten presentar una serie de vídeos de manera uniforme. También ayudan a los espectadores a encontrar tus vídeos entre todos los demás. "
 
- Y el último consejo, el más importante para mí: ¡ser creativo! En Instagram todo son fotos y vídeos estéticos o divertidos. Es imprescindible ofrecer un contenido de calidad y atractivo que sea relevante para su negocio y sus valores. Puedes seguir las tendencias y encontrar inspiración a través de la búsqueda de hashtags. No tengas miedo de ser original para destacar. Esto le ayudará y garantizará la visibilidad, las suscripciones y la interacción de su cuenta. Encuentros atractivos y únicos para destacar entre la multitud.
-  Instagram es una red útil para las marcas y divertida para los suscriptores . Para tener éxito en la comunicación en esta plataforma, tendrás que seguir estos consejos y, sobre todo, dedicarle tiempo para ser más eficaz. Instagram es una herramienta para profesionales: podemos llevar estadísticas fiables y gestionar varias cuentas en una sola
+**#7** - utilizar anotaciones Si buscas una forma fiable de hacer que tus vídeos sean más impresionantes e interactivos, utiliza las anotaciones. Permiten "superponer texto, enlaces y zonas activas en el vídeo" y así ayudar a "enriquecer la experiencia del vídeo mediante información, interactividad y compromiso". El único límite de las anotaciones es tu creatividad. La mayoría de las veces, se utilizan:
 
-Si tienes poco tiempo, una agencia especializada en la promoción en redes sociales puede ayudarte a atraer usuarios. Estos usuarios, una vez atraídos, se convertirán en grandes embajadores de su marca.
+Permitir a los espectadores avanzar en el vídeo (y así animarles a seguir viéndolo) Sugerir otros vídeos al espectador Añade un enlace a tu sitio web Añade un enlace para suscribirse a tu canal Añada una llamada a la acción (registro, más información, etc.) Como explica YouTube, "al animar a los espectadores a ver más vídeos puedes aumentar el tiempo que pasan en tu canal, lo que aumentará tu clasificación en las búsquedas y en los vídeos sugeridos". Al ganar puntos de vista y aumentar su audiencia, está obligado a atraer más suscriptores de YouTube.
 
- 
+**#8 **- publicar contenidos regularmente Cuántas veces has visitado la página de YouTube de tu empresa y te has molestado al comprobar que el último vídeo se publicó en 2019? Esta situación se da con demasiada frecuencia. El espectador se frustra entonces y se cuestiona la seriedad de la marca. Una de las mejores formas de atraer a los suscriptores de YouTube es simplemente convertirse en una fuente fiable de información proporcionando contenido con regularidad. Establezca objetivos realistas (por ejemplo, uno o dos vídeos nuevos a la semana) y cúmplalos. Al posicionar su marca como una marca de confianza para su público y clientes, está obligado a construir una comunidad leal. Como explica el Dr. Martin, jugador de baloncesto y experto en YouTube, no hace falta ser el mejor ni el más revolucionario. Basta con "ser el más persistente". Cuando se trata de nuevos contenidos, puedes ser el más robusto. Puedes establecer una agenda a la que te ceñirás, lo que te dará más credibilidad que la gente que publica cuando quiere o cuando tiene tiempo . "
 
- 
+**#9 **- que sea corto El vídeo medio de YouTube dura 4,4 minutos, por lo que es lógico que un vídeo corto tenga más posibilidades de captar la atención de su público. De media, los usuarios de YouTube se concentran en los vídeos durante unos tres minutos, y tú también deberías tenerlo en cuenta. Sin embargo, como ocurre con la mayoría de las estrategias de marketing, es importante ser flexible cuando la situación lo requiere.
+
+**#10 **- Colaborar con otros usuarios de YouTube Al igual que otras plataformas de redes sociales, YouTube cuenta con innumerables comunidades, algunas de las cuales se centran en temas relevantes para tu marca o negocio. Busca a otros usuarios de YouTube de tu sector e invítalos a colaborar en un vídeo o una serie de vídeos. Este tipo de acciones son beneficiosas para todos, ya que la promoción cruzada da visibilidad a ambas marcas en nuevos mercados y ayuda a atraer nuevos suscriptores de YouTube. Aparecer en tus vídeos. Haz un vídeo de YouTube y divídelo por la mitad. Sube tus vídeos a los canales de los demás.
+
+Invite a los espectadores a ver el canal de su socio. Colaborar a través de las redes sociales.
+
+**#11 **- promoción cruzada Además de la promoción cruzada en otros canales de YouTube a través de la colaboración, puedes atraer nuevos suscriptores promocionando tu contenido en diferentes canales y plataformas. Atrae tráfico a tu canal de YouTube añadiendo constantemente enlaces a tus boletines, a tu sitio web y a otras cuentas de redes sociales.
+
+También puedes hacer promoción cruzada en YouTube. Si gestionas más de un canal, puedes "convertir tu canal en un lugar de acceso a todos los demás canales que gestionas o te gustan". "
+
+**#12 **- Comprométase con su público Esto puede parecer obvio para cualquiera que conozca el valor de la interacción en los medios sociales, pero interactuar con los miembros de su audiencia es muy importante. Esto no significa sólo responder a sus preguntas, sino animarles a que las formulen y ofrecerles contenidos de calidad que den lugar a comentarios publicados.
+
+Es importante entender que lo que se conoce como la comunidad de YouTube no te permite simplemente publicar tu contenido y no volver a él después. Identifique lo que interesa a su comunidad activa y a los miembros del sector y hable de ello. ¿Sabes lo bonito que es que alguien comente de forma positiva o relevante tus publicaciones en las redes sociales? Haz lo mismo con otros usuarios de YouTube. Ya verás, toda buena acción tiene su recompensa.
+
+Si haces preguntas interesantes sobre los vídeos de otros usuarios, puedes iniciar un debate y conseguir que la audiencia y el usuario afectado vean tu propio canal. Si consigues posicionarte como un miembro activo de la comunidad, naturalmente conseguirás suscriptores. Estos son algunos puntos clave para interactuar con otros usuarios y aumentar tus suscriptores en YouTube:
+
+Dedica unos minutos al día a ver los canales y contenidos de otros YouTubers, y publica preguntas o comentarios relevantes. Anime a los miembros del público a hacer preguntas. Pida a los miembros de su audiencia que aporten ideas para el contenido. Organizar un concurso en YouTube, con respuestas en forma de videoclips. Para una guía más detallada sobre la participación en YouTube, la página de la Academia para escritores es un recurso extremadamente útil.
+
+**#13** - Premia a tus seguidores Puede interactuar con sus suscriptores y atraer a otros nuevos recompensándolos. A todo el mundo le gusta recibir regalos y premios gratis o que le toque el premio gordo, así que dale un motivo
 
